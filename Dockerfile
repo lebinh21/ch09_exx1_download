@@ -2,7 +2,7 @@ FROM tomcat:9.0-jdk17
 
 RUN rm -rf /usr/local/tomcat/webapps/*
 
-COPY ch08_ex1_email.war /usr/local/tomcat/webapps/ROOT.war
+COPY ch09_exx1_download.war /usr/local/tomcat/webapps/ROOT.war
 
 # Expose cổng 8080
 EXPOSE 8080
